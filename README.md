@@ -48,7 +48,7 @@ A glimpse into my work, learning, and achievements.
 
 Explore some of my favourite creative works and video edits.
 
-1. https://www.instagram.com/reel/DfkPSR_v_VF/?avpt=MTV4NjRqemR5ZzIxZA==
+1. https://www.instagram.com/reel/DfkPSR_v_VF/
 2. https://www.instagram.com/reel/DfHEC0TppSJ/
 3. https://www.instagram.com/reel/DTx5qJjDw61/
 
