@@ -48,7 +48,7 @@ import {
 } from "react-icons/fa";
 
 import image from './assets/MY PROF image.png';
-import Excel from './assets/excel.jpg';
+import Excel from './assets/Excel.jpg';
 import GoogleAds from './assets/Google Ads.jpg';
 import SEO from './assets/SEO.jpg';
 import Internship from './assets/Internship.jpeg';
